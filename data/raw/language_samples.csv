@@ -1,0 +1,55 @@
+text,language,topic
+"ሰላም ኢትዮጵያ እንዴት ናችሁ።",amharic,greeting
+"እንኳን ደህና መጡ ወደ አዲስ አበባ።",amharic,greeting
+"ጤና ይስጥልኝ እንደምን አደራችሁ።",amharic,greeting
+"ሰላም ለሁላችሁም መልካም ቀን ይሁንላችሁ።",amharic,greeting
+"እንደምን ዋላችሁ ቤተሰቦቼ እና ጓደኞቼ።",amharic,greeting
+"ወደ ጅማ ከተማ በሰላም ስለመጣችሁ ደስ ብሎናል።",amharic,greeting
+"የጂማ ዩኒቨርሲቲ ተማሪዎች ሶፍትዌር ይማራሉ።",amharic,education
+"ትምህርት ለሀገር እድገት መሰረት ነው።",amharic,education
+"መምህራን እና ተማሪዎች በቤተ መጻሕፍት ውስጥ ያጠናሉ።",amharic,education
+"ከፍተኛ ትምህርት የምርምር ክህሎትን ያዳብራል።",amharic,education
+"ተማሪዎች ፈተናቸውን በትጋት እየተዘጋጁ ነው።",amharic,education
+"ሳይንስና ሂሳብ በትምህርት ቤቶች በስፋት ይሰጣሉ።",amharic,education
+"አርቴፊሻል ኢንተለጀንስ በኢትዮጵያ እያደገ ነው።",amharic,technology
+"የኮምፒውተር ሳይንስ ፕሮግራሚንግ በጣም ጠቃሚ ነው።",amharic,technology
+"የተፈጥሮ ቋንቋ ማቀነባበሪያ ኮምፒውተሮች ቋንቋ እንዲረዱ ያግዛል።",amharic,technology
+"ዘመናዊ ሶፍትዌር እና ዳታቤዝ ስርዓቶች ስራን ያቀላጥፋሉ።",amharic,technology
+"የማሽን መማሪያ ሞዴሎች ከትልቅ መረጃ ይማራሉ።",amharic,technology
+"የሞባይል እና የድረ-ገጽ አፕሊኬሽኖች በፍጥነት እየተስፋፉ ናቸው።",amharic,technology
+"Akkam jirtu nageenyi keessan nagaa dhaa?",oromo,greeting
+"Baga nagaan gara biyya Oromiyaa dhuftan.",oromo,greeting
+"Akkam bultan nagaa keessanii?",oromo,greeting
+"Nagaa fi jaalalli isiniif haa baay'atu.",oromo,greeting
+"Baga nagayaan gara magaalaa Jimmaa dhuftan.",oromo,greeting
+"Harka fuune akkam ooltan hundi keessan.",oromo,greeting
+"Barattoonni Yuunivarsiitii Jimmaa barnoota isaanii hordofu.",oromo,education
+"Barumsi bu'uura guddina biyyaati.",oromo,education
+"Barsiisonni fi barattoonni mana kitaabaa keessatti dubbisu.",oromo,education
+"Qorannoon saayinsii dandeettii barattootaa cimsa.",oromo,education
+"Barattoonni qormaata isaanii qophaa'aa jiru.",oromo,education
+"Barnoonni teeknikaa fi ogummaa hojii uumuuf gargaara.",oromo,education
+"Teknooloojiin sammuu namtolchee yeroo ammaa saffisaan guddachaa jira.",oromo,technology
+"Barattoonni pirojektii afaan Oromoo irratti hojjechaa jiru.",oromo,technology
+"Kompiyuutara fi interneetiin odeeffannoo saffisaan dabarsu.",oromo,technology
+"Sagantaan sooftiweerii hojii guyyaa guyyaa salphisa.",oromo,technology
+"Xiinxalli daataa murtoo sirrii fudhachuuf barbaachisaa dha.",oromo,technology
+"Appilikeeshiniin moobaayilaa tajaajila hawaasaa fooyyesseera.",oromo,technology
+"Hello Ethiopia, how are you doing today?",english,greeting
+"Welcome to Addis Ababa and Jimma University.",english,greeting
+"Good morning everyone, wishing you a great day.",english,greeting
+"Warm greetings to all our friends and colleagues.",english,greeting
+"It is wonderful to welcome you to our campus.",english,greeting
+"Hello and welcome to the Ethiopian language AI demo.",english,greeting
+"Software engineering students build practical AI applications.",english,education
+"Quality education supports long-term national development.",english,education
+"University students study algorithms and data structures in the library.",english,education
+"Academic research strengthens problem-solving skills.",english,education
+"Teachers guide students through hands-on laboratory sessions.",english,education
+"Higher education prepares graduates for real-world engineering challenges.",english,education
+"Machine learning models extract patterns from multilingual text.",english,technology
+"Natural language processing helps computers analyze human languages.",english,technology
+"Modern software systems rely on clean APIs and databases.",english,technology
+"Artificial intelligence is transforming healthcare and agriculture.",english,technology
+"Developers train classification models using labeled datasets.",english,technology
+"Cloud computing and mobile apps connect users across the country.",english,technology
